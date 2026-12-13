@@ -29,3 +29,22 @@ Do not publish legal allegations as established facts. Clearly distinguish plead
 
 ## ChatGPT-assisted maintenance
 The GitHub connector can read and update files in this repository. Future instructions can request edits to navigation, page copy, design tokens, page layouts and new publication pages. Review changes before deployment.
+
+## Publishing articles and news
+
+All public posts are stored in `content/posts.json`. Each entry uses this structure:
+
+```json
+{
+  "slug": "example-case-analysis",
+  "type": "article",
+  "category": "Constitutional Law",
+  "date": "2026-12-13",
+  "title": "A sample title",
+  "excerpt": "A short summary shown in the listing.",
+  "body": "First paragraph.\\n\\nSecond paragraph.",
+  "published": false
+}
+```
+
+Use `"type": "article"` for analysis or `"type": "news"` for updates. Set `published` to `true` only after the text, dates, case details and source references have been checked. The homepage and the relevant listing page update automatically from this file. Each post opens on its own reading page. ChatGPT can add, revise or unpublish entries by editing this JSON file in GitHub.
