@@ -1,4 +1,4 @@
-# The Right Angle
+# Jeyankondar
 
 Independent legal journalism — law, courts and constitutionalism.
 
