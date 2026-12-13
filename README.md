@@ -1,6 +1,6 @@
 # Jeyankondar
 
-Independent legal journalism — law, courts and constitutionalism.
+Personal legal website — law, courts and constitutionalism.
 
 ## Current version
 A lightweight, responsive static website built with semantic HTML, CSS and vanilla JavaScript. The project uses no runtime framework or paid dependency.
@@ -9,7 +9,7 @@ A lightweight, responsive static website built with semantic HTML, CSS and vanil
 - `/` — Homepage
 - `/articles/` — Articles and analysis
 - `/news/` — Court and legal news
-- `/about/` — Publication profile
+- `/about/` — Personal profile
 - `/contact/` — Contact page
 
 ## Local preview
